@@ -53,6 +53,7 @@ business returns, and state tax. This is an estimate, not tax advice; the IRS no
 
 - Web, with a printable breakdown: [IRS penalty and interest calculator](https://simpletoolshop.com/simple-money-sheets/irs-penalty-and-interest-calculator/)
 - Microsoft Edge add-on for tax preparers: [IRS Penalty & Interest](https://microsoftedge.microsoft.com/addons/detail/anldhoneiomjpgbiieceialaefehabph)
+- How it's built and tested (interest math, skill layout, the docs-vs-code test): [write-up on dev.to](https://dev.to/jessepy/dont-let-the-model-do-the-math-packaging-a-tested-irs-penalty-calculator-as-a-claude-skill-6d4)
 - Want a calculator like this on your firm's website, with your branding? [Custom calculator, $90](https://jamccormick.gumroad.com/l/custom-website-calculator)
 
 Rates are updated when the IRS announces each quarter. Not affiliated with the IRS. MIT license.
